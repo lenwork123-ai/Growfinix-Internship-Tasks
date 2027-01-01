@@ -11,9 +11,9 @@ A custom VPC in ap-south-1 with a public subnet, and a Linux EC2 instance (t2.mi
 5. Terminated the instance and deleted the VPC to avoid charges.
 
 ## Screenshots
-- task4-vpc.png: VPC and public subnet
-- task4-security-group.png: Security group inbound rules
-- task4-ec2-running.png: Running EC2 instance
+- task3-vpc.png: VPC and public subnet
+- task3-security-group.png: Security group inbound rules
+- task3-ec2-running.png: Running EC2 instance
 
 ## Tools
 AWS VPC, Amazon EC2, Security Groups
