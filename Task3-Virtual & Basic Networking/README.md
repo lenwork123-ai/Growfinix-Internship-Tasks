@@ -1,4 +1,4 @@
-# Task 4: Virtual Machines & Basic Networking (VPC)
+# Task 3: Virtual Machines & Basic Networking (VPC)
 
 ## What I built
 A custom VPC in ap-south-1 with a public subnet, and a Linux EC2 instance (t2.micro) inside it. A security group allows HTTP and HTTPS from anywhere and SSH only from my own IP.
