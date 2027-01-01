@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manresa Real Estate - Login</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1e3a5f, #2e6da4);
+      padding: 16px;
+    }
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 380px;
+      padding: 32px 28px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    h1 { font-size: 22px; color: #1e3a5f; text-align: center; }
+    .subtitle { text-align: center; color: #666; font-size: 14px; margin: 6px 0 24px; }
+    label { display: block; font-size: 14px; color: #333; margin-bottom: 6px; }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    input:focus { outline: none; border-color: #2e6da4; }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2e6da4;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #1e3a5f; }
+    .message { margin-top: 14px; text-align: center; font-size: 14px; min-height: 20px; }
+    .error { color: #c0392b; }
+    .success { color: #27ae60; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Manresa Real Estate</h1>
+    <p class="subtitle">Sign in to view your properties</p>
+
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button type="submit">Sign In</button>
+    </form>
+
+    <p id="message" class="message"></p>
+  </div>
+
+  <script>
+    // Demo only: this checks the form in the browser. It is not real authentication.
+    document.getElementById('loginForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+      const msg = document.getElementById('message');
+
+      if (password.length < 6) {
+        msg.textContent = 'Password must be at least 6 characters.';
+        msg.className = 'message error';
+      } else {
+        msg.textContent = 'Welcome back, ' + email + '!';
+        msg.className = 'message success';
+      }
+    });
+  </script>
+</body>
+</html>
